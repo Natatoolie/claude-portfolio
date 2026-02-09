@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="natdevs — Crafting Digital Experiences That Convert. Professional web development, UI/UX design, and performance optimization." />
+  <meta name="theme-color" content="#0a0a0f" />
+
+  <title>natdevs — Web Developer Portfolio</title>
+
+  <!-- Google Fonts: Inter for body, Space Grotesk for headings -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <!-- ============================================
+       NAVIGATION
+       Fixed top nav with logo, links, and hamburger
+       ============================================ -->
+  <nav class="navbar" id="navbar" aria-label="Main navigation">
+    <div class="container navbar__inner">
+      <a href="#hero" class="navbar__logo" aria-label="natdevs home">
+        <span class="logo-bracket">&lt;</span>natdevs<span class="logo-bracket"> /&gt;</span>
+      </a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="navbar__links" id="navLinks" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact" class="btn btn--small">Let's Talk</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       HERO SECTION
+       Full-viewport intro with brand name, tagline,
+       and primary CTA
+       ============================================ -->
+  <section class="hero" id="hero">
+    <div class="container hero__content">
+      <p class="hero__greeting animate-on-scroll">Hi, I'm</p>
+      <h1 class="hero__title animate-on-scroll">
+        <span class="logo-bracket">&lt;</span>natdevs<span class="logo-bracket"> /&gt;</span>
+      </h1>
+      <p class="hero__tagline animate-on-scroll">Crafting Digital Experiences That Convert</p>
+      <p class="hero__description animate-on-scroll">
+        I build fast, accessible, and beautiful web experiences that help businesses grow.
+        From pixel-perfect interfaces to robust backends — I turn ideas into production-ready code.
+      </p>
+      <div class="hero__cta animate-on-scroll">
+        <a href="#contact" class="btn btn--primary">Let's Work Together</a>
+        <a href="#projects" class="btn btn--outline">View My Work</a>
+      </div>
+
+      <!-- Decorative floating code snippets -->
+      <div class="hero__decoration" aria-hidden="true">
+        <span class="float-tag float-tag--1">&lt;div&gt;</span>
+        <span class="float-tag float-tag--2">{ }</span>
+        <span class="float-tag float-tag--3">&lt;/&gt;</span>
+        <span class="float-tag float-tag--4">( )</span>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ABOUT SECTION
+       Brief bio and brand story
+       ============================================ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <h2 class="section__title animate-on-scroll">
+        <span class="section__number">01.</span> About Me
+      </h2>
+
+      <div class="about__grid">
+        <!-- Profile image placeholder -->
+        <div class="about__image-wrapper animate-on-scroll">
+          <div class="about__image" role="img" aria-label="Profile photo of natdevs">
+            <div class="about__image-placeholder">
+              <i class="fa-solid fa-code fa-3x"></i>
+            </div>
+          </div>
+          <div class="about__image-border" aria-hidden="true"></div>
+        </div>
+
+        <div class="about__text">
+          <p class="animate-on-scroll">
+            I'm a <strong>full-stack web developer</strong> with a passion for creating digital experiences
+            that are both visually stunning and highly performant. With over 5 years of experience, I've
+            helped startups and established businesses bring their visions to life.
+          </p>
+          <p class="animate-on-scroll">
+            My approach combines clean, maintainable code with thoughtful design decisions. I believe that
+            great software isn't just about functionality — it's about the experience. Every pixel, every
+            interaction, and every millisecond of load time matters.
+          </p>
+          <p class="animate-on-scroll">
+            When I'm not coding, you'll find me exploring new technologies, contributing to open-source
+            projects, or writing about web development best practices.
+          </p>
+
+          <!-- Tech stack badges -->
+          <div class="about__stack animate-on-scroll">
+            <h3 class="about__stack-title">My Tech Stack</h3>
+            <ul class="tag-list" role="list">
+              <li class="tag">JavaScript</li>
+              <li class="tag">TypeScript</li>
+              <li class="tag">React</li>
+              <li class="tag">Next.js</li>
+              <li class="tag">Node.js</li>
+              <li class="tag">Python</li>
+              <li class="tag">PostgreSQL</li>
+              <li class="tag">Tailwind CSS</li>
+              <li class="tag">Docker</li>
+              <li class="tag">AWS</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SERVICES SECTION
+       Grid of offered services with icons
+       ============================================ -->
+  <section class="services section" id="services">
+    <div class="container">
+      <h2 class="section__title animate-on-scroll">
+        <span class="section__number">02.</span> What I Do
+      </h2>
+      <p class="section__subtitle animate-on-scroll">
+        I offer end-to-end web development services to bring your project from concept to launch.
+      </p>
+
+      <div class="services__grid">
+        <article class="service-card animate-on-scroll" tabindex="0">
+          <div class="service-card__icon">
+            <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+          </div>
+          <h3 class="service-card__title">Web Development</h3>
+          <p class="service-card__description">
+            Custom websites and web applications built with modern frameworks. From SPAs to
+            full-stack platforms, I deliver scalable, maintainable solutions.
+          </p>
+        </article>
+
+        <article class="service-card animate-on-scroll" tabindex="0">
+          <div class="service-card__icon">
+            <i class="fa-solid fa-palette" aria-hidden="true"></i>
+          </div>
+          <h3 class="service-card__title">UI/UX Design</h3>
+          <p class="service-card__description">
+            User-centered design that balances aesthetics with usability. I create intuitive
+            interfaces that delight users and drive conversions.
+          </p>
+        </article>
+
+        <article class="service-card animate-on-scroll" tabindex="0">
+          <div class="service-card__icon">
+            <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+          </div>
+          <h3 class="service-card__title">Performance Optimization</h3>
+          <p class="service-card__description">
+            Speed matters. I audit and optimize web applications for Core Web Vitals, ensuring
+            fast load times and smooth interactions.
+          </p>
+        </article>
+
+        <article class="service-card animate-on-scroll" tabindex="0">
+          <div class="service-card__icon">
+            <i class="fa-solid fa-plug" aria-hidden="true"></i>
+          </div>
+          <h3 class="service-card__title">API Development</h3>
+          <p class="service-card__description">
+            RESTful and GraphQL APIs designed for reliability and developer experience.
+            Clean documentation, proper auth, and thorough testing included.
+          </p>
+        </article>
+
+        <article class="service-card animate-on-scroll" tabindex="0">
+          <div class="service-card__icon">
+            <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+          </div>
+          <h3 class="service-card__title">E-Commerce Solutions</h3>
+          <p class="service-card__description">
+            Online stores that sell. From payment integration to inventory management,
+            I build commerce experiences that maximize revenue.
+          </p>
+        </article>
+
+        <article class="service-card animate-on-scroll" tabindex="0">
+          <div class="service-card__icon">
+            <i class="fa-solid fa-comments" aria-hidden="true"></i>
+          </div>
+          <h3 class="service-card__title">Technical Consulting</h3>
+          <p class="service-card__description">
+            Strategic guidance on architecture, tech stack selection, and development workflows.
+            I help teams make informed decisions.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PROJECTS SECTION
+       Portfolio grid with project cards
+       ============================================ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <h2 class="section__title animate-on-scroll">
+        <span class="section__number">03.</span> Featured Projects
+      </h2>
+      <p class="section__subtitle animate-on-scroll">
+        A selection of recent work that showcases my skills and approach to problem-solving.
+      </p>
+
+      <div class="projects__grid">
+        <!-- Project 1 -->
+        <article class="project-card animate-on-scroll">
+          <div class="project-card__image" role="img" aria-label="Screenshot of CloudFlow Dashboard project">
+            <div class="project-card__image-placeholder">
+              <i class="fa-solid fa-cloud fa-2x" aria-hidden="true"></i>
+              <span>CloudFlow Dashboard</span>
+            </div>
+            <div class="project-card__overlay">
+              <a href="#" class="project-card__link" aria-label="View CloudFlow Dashboard live demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a href="#" class="project-card__link" aria-label="View CloudFlow Dashboard source code">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-card__content">
+            <h3 class="project-card__title">CloudFlow Dashboard</h3>
+            <p class="project-card__description">
+              A real-time analytics dashboard for SaaS companies. Features interactive charts,
+              team collaboration tools, and automated reporting with PDF export.
+            </p>
+            <ul class="tag-list tag-list--small" role="list">
+              <li class="tag">React</li>
+              <li class="tag">TypeScript</li>
+              <li class="tag">D3.js</li>
+              <li class="tag">Node.js</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card animate-on-scroll">
+          <div class="project-card__image" role="img" aria-label="Screenshot of FreshCart E-Commerce project">
+            <div class="project-card__image-placeholder">
+              <i class="fa-solid fa-bag-shopping fa-2x" aria-hidden="true"></i>
+              <span>FreshCart E-Commerce</span>
+            </div>
+            <div class="project-card__overlay">
+              <a href="#" class="project-card__link" aria-label="View FreshCart E-Commerce live demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a href="#" class="project-card__link" aria-label="View FreshCart E-Commerce source code">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-card__content">
+            <h3 class="project-card__title">FreshCart E-Commerce</h3>
+            <p class="project-card__description">
+              A full-featured online grocery marketplace with real-time inventory tracking,
+              Stripe payments, and a mobile-optimized checkout flow achieving 94% completion rate.
+            </p>
+            <ul class="tag-list tag-list--small" role="list">
+              <li class="tag">Next.js</li>
+              <li class="tag">Stripe</li>
+              <li class="tag">PostgreSQL</li>
+              <li class="tag">Tailwind</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card animate-on-scroll">
+          <div class="project-card__image" role="img" aria-label="Screenshot of DevSync Collaboration project">
+            <div class="project-card__image-placeholder">
+              <i class="fa-solid fa-users fa-2x" aria-hidden="true"></i>
+              <span>DevSync Collaboration</span>
+            </div>
+            <div class="project-card__overlay">
+              <a href="#" class="project-card__link" aria-label="View DevSync Collaboration live demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a href="#" class="project-card__link" aria-label="View DevSync Collaboration source code">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-card__content">
+            <h3 class="project-card__title">DevSync Collaboration</h3>
+            <p class="project-card__description">
+              A real-time code collaboration platform with live cursors, integrated chat,
+              version history, and support for 20+ programming languages.
+            </p>
+            <ul class="tag-list tag-list--small" role="list">
+              <li class="tag">WebSockets</li>
+              <li class="tag">React</li>
+              <li class="tag">Express</li>
+              <li class="tag">MongoDB</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card animate-on-scroll">
+          <div class="project-card__image" role="img" aria-label="Screenshot of HealthPulse Fitness App project">
+            <div class="project-card__image-placeholder">
+              <i class="fa-solid fa-heart-pulse fa-2x" aria-hidden="true"></i>
+              <span>HealthPulse Fitness</span>
+            </div>
+            <div class="project-card__overlay">
+              <a href="#" class="project-card__link" aria-label="View HealthPulse Fitness App live demo">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a href="#" class="project-card__link" aria-label="View HealthPulse Fitness App source code">
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-card__content">
+            <h3 class="project-card__title">HealthPulse Fitness App</h3>
+            <p class="project-card__description">
+              A progressive web app for fitness tracking with workout plans, nutrition logging,
+              progress analytics, and social challenges. Works offline with service workers.
+            </p>
+            <ul class="tag-list tag-list--small" role="list">
+              <li class="tag">PWA</li>
+              <li class="tag">Vue.js</li>
+              <li class="tag">Firebase</li>
+              <li class="tag">Chart.js</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       TESTIMONIALS SECTION
+       Client reviews carousel
+       ============================================ -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <h2 class="section__title animate-on-scroll">
+        <span class="section__number">04.</span> Client Testimonials
+      </h2>
+      <p class="section__subtitle animate-on-scroll">
+        Don't just take my word for it — here's what clients have to say.
+      </p>
+
+      <div class="testimonials__grid">
+        <article class="testimonial-card animate-on-scroll">
+          <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+          </div>
+          <blockquote class="testimonial-card__quote">
+            "natdevs transformed our outdated website into a modern, high-converting platform.
+            Our page load times dropped by 60% and organic traffic doubled within three months.
+            Exceptional work."
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <div>
+              <p class="testimonial-card__name">Sarah Chen</p>
+              <p class="testimonial-card__role">CEO, TechVenture Labs</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card animate-on-scroll">
+          <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+          </div>
+          <blockquote class="testimonial-card__quote">
+            "Working with natdevs was a game-changer for our startup. They didn't just write code —
+            they understood our business goals and delivered a product that exceeded every expectation.
+            Highly recommended."
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <div>
+              <p class="testimonial-card__name">Marcus Rivera</p>
+              <p class="testimonial-card__role">Founder, Stackbridge</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card animate-on-scroll">
+          <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <i class="fa-solid fa-star" aria-hidden="true"></i>
+          </div>
+          <blockquote class="testimonial-card__quote">
+            "The attention to detail is incredible. From accessibility to performance, every aspect
+            of our app was carefully crafted. natdevs is our go-to developer for every new project."
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar" aria-hidden="true">
+              <i class="fa-solid fa-user"></i>
+            </div>
+            <div>
+              <p class="testimonial-card__name">Emily Nakamura</p>
+              <p class="testimonial-card__role">Product Lead, DesignFirst Agency</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT SECTION
+       Form with validation + social links
+       ============================================ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <h2 class="section__title animate-on-scroll">
+        <span class="section__number">05.</span> Get In Touch
+      </h2>
+      <p class="section__subtitle animate-on-scroll">
+        Have a project in mind? Let's build something amazing together.
+      </p>
+
+      <div class="contact__grid">
+        <form class="contact__form animate-on-scroll" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              class="form-input"
+              placeholder="John Doe"
+              required
+              autocomplete="name"
+              aria-describedby="nameError"
+            />
+            <span class="form-error" id="nameError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="form-input"
+              placeholder="john@example.com"
+              required
+              autocomplete="email"
+              aria-describedby="emailError"
+            />
+            <span class="form-error" id="emailError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              class="form-input form-textarea"
+              placeholder="Tell me about your project..."
+              rows="5"
+              required
+              aria-describedby="messageError"
+            ></textarea>
+            <span class="form-error" id="messageError" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+            <span class="btn__text">Send Message</span>
+            <span class="btn__loading" aria-hidden="true">
+              <i class="fa-solid fa-spinner fa-spin"></i> Sending...
+            </span>
+          </button>
+
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+            <i class="fa-solid fa-check-circle"></i>
+            <p>Thanks for reaching out! I'll get back to you within 24 hours.</p>
+          </div>
+        </form>
+
+        <div class="contact__info animate-on-scroll">
+          <div class="contact__info-item">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            <div>
+              <h3>Email</h3>
+              <a href="mailto:hello@natdevs.com">hello@natdevs.com</a>
+            </div>
+          </div>
+
+          <div class="contact__info-item">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <div>
+              <h3>Location</h3>
+              <p>Available Worldwide (Remote)</p>
+            </div>
+          </div>
+
+          <div class="contact__info-item">
+            <i class="fa-solid fa-clock" aria-hidden="true"></i>
+            <div>
+              <h3>Availability</h3>
+              <p>Open to new projects</p>
+            </div>
+          </div>
+
+          <div class="contact__socials">
+            <h3>Connect with me</h3>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="GitHub profile">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="LinkedIn profile">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="Twitter profile">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+              <a href="#" class="social-link" aria-label="Dribbble profile">
+                <i class="fa-brands fa-dribbble"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="navbar__logo" aria-label="natdevs home">
+          <span class="logo-bracket">&lt;</span>natdevs<span class="logo-bracket"> /&gt;</span>
+        </a>
+        <p class="footer__tagline">Crafting Digital Experiences That Convert</p>
+      </div>
+
+      <nav class="footer__links" aria-label="Footer navigation">
+        <h3>Quick Links</h3>
+        <ul role="list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__social">
+        <h3>Follow Me</h3>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="GitHub profile">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="#" class="social-link" aria-label="LinkedIn profile">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter profile">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+          <a href="#" class="social-link" aria-label="Dribbble profile">
+            <i class="fa-brands fa-dribbble"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2026 natdevs. All rights reserved. Built with passion and clean code.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script type="module" src="/src/script.js"></script>
+</body>
+</html>
